@@ -1,11 +1,11 @@
 {
   "name": "North West Sport Courts",
   "short_name": "NWSC",
-  "description": "Sport court construction and resurfacing for the Pacific Northwest.",
+  "description": "Sport court construction and resurfacing across the Puget Sound region.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FFFFFF",
-  "theme_color": "#1F5FA6",
+  "background_color": "#15233F",
+  "theme_color": "#15233F",
   "icons": [
     {
       "src": "/favicon-192.png",
@@ -20,16 +20,10 @@
       "purpose": "any"
     },
     {
-      "src": "/favicon-512.png",
+      "src": "/favicon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
-    },
-    {
-      "src": "/favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
     }
   ]
 }

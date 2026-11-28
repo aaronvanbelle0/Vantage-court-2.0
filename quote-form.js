@@ -20,7 +20,7 @@
     if (!status) return;
     status.textContent = message;
     status.className = 'form-status text-sm ' +
-      (ok ? 'text-[#0EA5E9] font-semibold' : 'text-red-400');
+      (ok ? 'text-[#8DB4E2] font-semibold' : 'text-red-400');
     status.classList.remove('hidden');
   }
 

@@ -17,7 +17,7 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <meta name="theme-color" content="#1F5FA6" />
+  <meta name="theme-color" content="#15233F" />
   <meta name="description" content="Sport court resurfacing and crack repair in NW Washington, including pickleball court crack repair. Recoat and restripe for a fraction of a new build." />
   <link rel="canonical" href="https://nwsportcourts.com/resurfacing.html" />
   <link rel="preload" as="image" href="Tennisct.avif" />
@@ -32,35 +32,37 @@
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --color-bg:           #1F2937;
-      --color-bg-deep:      #111827;
-      --color-accent:       #0EA5E9;
-      --color-accent-hover: #38BDF8;
+      --color-bg:           #1C2E52;
+      --color-bg-deep:      #15233F;
+      --color-accent:       #8DB4E2;
+      --color-accent-hover: #B5CFEE;
+      --color-cta:          #2F6DB5;
+      --color-cta-hover:    #3B7DCB;
       --color-border:       rgba(255,255,255,0.12);
     }
-    body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; background-color: var(--color-bg-deep); color: white; }
+    body { font-family: 'Barlow', sans-serif; scroll-behavior: smooth; background-color: var(--color-bg-deep); color: white; }
     .backdrop-blur-xl { backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px); }
     .reveal { opacity: 0; transform: translateY(20px); transition: all 0.6s ease-out; }
     .reveal.active { opacity: 1; transform: translateY(0); }
-    .btn-primary { background-color: var(--color-accent); color: #0B1220; }
-    .btn-primary:hover { background-color: var(--color-accent-hover); }
+    .btn-primary { background-color: var(--color-cta); color: #FFFFFF; }
+    .btn-primary:hover { background-color: var(--color-cta-hover); }
     .btn-secondary { border: 2px solid rgba(255,255,255,0.25); color: #FFFFFF; }
     .btn-secondary:hover { border-color: var(--color-accent); color: var(--color-accent); }
     .accent-text { color: var(--color-accent); }
     .accent-line { background-color: var(--color-accent); }
-    .card { background-color: #1F2937; border: 1px solid var(--color-border); transition: border-color 0.2s; }
+    .card { background-color: #1C2E52; border: 1px solid var(--color-border); transition: border-color 0.2s; }
     .card:hover { border-color: var(--color-accent); }
     .hero-bg {
-      background-image: linear-gradient(rgba(17,24,39,0.80), rgba(17,24,39,0.85)), url('Tennisct.avif');
+      background-image: linear-gradient(rgba(21,35,63,0.80), rgba(21,35,63,0.85)), url('Tennisct.avif');
       background-size: cover;
       background-position: center;
     }
     .mobile-cta {
       position: fixed; bottom: 0; left: 0; right: 0; z-index: 60;
-      background: #111827; border-top: 1px solid rgba(255,255,255,0.15);
+      background: #15233F; border-top: 1px solid rgba(255,255,255,0.15);
       padding: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
       box-shadow: 0 -4px 20px rgba(0,0,0,0.4);
     }
@@ -69,7 +71,7 @@
       padding: 14px 12px; border-radius: 8px; font-weight: 600; font-size: 14px;
       text-decoration: none; transition: all 0.15s;
     }
-    .mobile-cta .cta-call { background: var(--color-accent); color: #0B1220; }
+    .mobile-cta .cta-call { background: var(--color-cta); color: #FFFFFF; }
     .mobile-cta .cta-email { background: transparent; color: #FFFFFF; border: 2px solid rgba(255,255,255,0.25); }
     @media (max-width: 767px) { body { padding-bottom: 76px; } }
     @media (min-width: 768px) { .mobile-cta { display: none; } }
@@ -81,7 +83,7 @@
       left: 50%;
       transform: translateX(-50%) translateY(-8px);
       min-width: 240px;
-      background: #1F2937;
+      background: #1C2E52;
       border: 1px solid rgba(255,255,255,0.15);
       border-radius: 12px;
       padding: 8px;
@@ -106,8 +108,8 @@
       color: rgba(255,255,255,0.85);
       transition: all 0.12s;
     }
-    .nav-dropdown-menu a:hover { background: rgba(14,165,233,0.12); color: #0EA5E9; }
-    .nav-dropdown-menu a.active { color: #0EA5E9; background: rgba(14,165,233,0.10); }
+    .nav-dropdown-menu a:hover { background: rgba(141,180,226,0.12); color: #8DB4E2; }
+    .nav-dropdown-menu a.active { color: #8DB4E2; background: rgba(141,180,226,0.10); }
     .nav-dropdown-menu .menu-desc {
       display: block;
       font-size: 11px;
@@ -115,18 +117,18 @@
       margin-top: 2px;
       font-weight: 400;
     }
-    .nav-dropdown-menu a:hover .menu-desc { color: rgba(14,165,233,0.65); }
+    .nav-dropdown-menu a:hover .menu-desc { color: rgba(141,180,226,0.65); }
     .nav-chevron { transition: transform 0.18s; }
     .nav-dropdown:hover .nav-chevron,
     .nav-dropdown.open .nav-chevron { transform: rotate(180deg); }
     .nav-link-active { color: #FFFFFF; font-weight: 600; }
-    .nav-link-active-accent { color: #0EA5E9; font-weight: 600; }
+    .nav-link-active-accent { color: #8DB4E2; font-weight: 600; }
 
     /* Mobile menu */
     .mobile-menu {
       position: fixed;
       top: 0; left: 0; right: 0; bottom: 0;
-      background: #111827;
+      background: #15233F;
       z-index: 80;
       padding: 20px;
       overflow-y: auto;
@@ -150,12 +152,20 @@
       border-bottom: 1px solid rgba(255,255,255,0.05);
     }
     .mobile-menu-sub:last-child { border-bottom: none; }
-    .mobile-menu-link.active { color: #0EA5E9; }
-    .mobile-menu-sub.active { color: #0EA5E9; }
+    .mobile-menu-link.active { color: #8DB4E2; }
+    .mobile-menu-sub.active { color: #8DB4E2; }
     @media (min-width: 768px) {
       .mobile-menu, .mobile-menu-trigger { display: none !important; }
     }
 
+  
+    /* NWSC brand guide v1.0 (Nov 2026) */
+    h1, h2, h3, .font-display { font-family: 'Barlow Semi Condensed', 'Barlow', sans-serif; }
+    h1, h2 { text-transform: uppercase; letter-spacing: 0 !important; }
+    .uppercase.tracking-wider, .uppercase.tracking-widest { font-family: 'Barlow Semi Condensed', 'Barlow', sans-serif; font-weight: 600; letter-spacing: 0.14em; }
+    .nwsc-lockup { display: flex; align-items: center; gap: 10px; }
+    .nwsc-mark { display: block; flex-shrink: 0; }
+    .nwsc-wordmark { font-family: 'Barlow Semi Condensed', 'Barlow', sans-serif; font-weight: 700; text-transform: uppercase; line-height: 0.95; color: #FFFFFF; border-left: 2px solid rgba(255,255,255,0.85); padding-left: 10px; letter-spacing: 0; }
   </style>
   <script type="application/ld+json">
 {
@@ -290,15 +300,9 @@
 <body class="antialiased">
 
 <header class="fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[min(96%,1180px)]">
-  <nav class="flex items-center justify-between px-4 md:px-8 py-3.5 rounded-lg border border-white/10 bg-[#1F2937]/85 backdrop-blur-xl" aria-label="Main">
+  <nav class="flex items-center justify-between px-4 md:px-8 py-3.5 rounded-lg border border-white/10 bg-[#1C2E52]/85 backdrop-blur-xl" aria-label="Main">
     <a href="index.html" class="flex items-center gap-3">
-      <svg width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <circle cx="16" cy="16" r="16" fill="#1F5FA6"/><rect x="6.9" y="9.6" width="18.2" height="12.8" fill="none" stroke="#FFFFFF" stroke-width="2.7"/><line x1="16" y1="9.6" x2="16" y2="22.4" stroke="#FFFFFF" stroke-width="2.7"/>
-      </svg>
-      <div class="flex flex-col leading-tight">
-        <span class="text-[13px] md:text-[14px] font-bold text-white">North West Sport Courts</span>
-        <span class="hidden md:block text-[10px] text-white/60">Bellingham &middot; Seattle &middot; Tacoma</span>
-      </div>
+      <span class="nwsc-lockup"><img src="/assets/brand/nwsc-mark-reverse.webp" alt="" class="nwsc-mark" width="67" height="36" style="height:36px;width:auto"><span class="nwsc-wordmark" style="font-size:15px">North West<br>Sport Courts</span></span>
     </a>
 
     <!-- Desktop nav -->
@@ -364,10 +368,7 @@
 <div id="mobile-menu" class="mobile-menu" role="dialog" aria-modal="true" aria-label="Site menu">
   <div class="flex items-center justify-between mb-6">
     <a href="index.html" class="flex items-center gap-3">
-      <svg width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <circle cx="16" cy="16" r="16" fill="#1F5FA6"/><rect x="6.9" y="9.6" width="18.2" height="12.8" fill="none" stroke="#FFFFFF" stroke-width="2.7"/><line x1="16" y1="9.6" x2="16" y2="22.4" stroke="#FFFFFF" stroke-width="2.7"/>
-      </svg>
-      <span class="text-[14px] font-bold text-white">North West Sport Courts</span>
+      <span class="nwsc-lockup"><img src="/assets/brand/nwsc-mark-reverse.webp" alt="" class="nwsc-mark" width="60" height="32" style="height:32px;width:auto"><span class="nwsc-wordmark" style="font-size:14px">North West<br>Sport Courts</span></span>
     </a>
     <button class="flex items-center justify-center w-9 h-9 rounded-md border border-white/15" type="button" aria-label="Close menu" onclick="document.getElementById('mobile-menu').classList.remove('open')">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
@@ -403,7 +404,7 @@
 
 <!-- Hero -->
 <section class="hero-bg relative min-h-[70vh] flex items-center overflow-hidden">
-  <div class="absolute inset-0 opacity-50" style="background:radial-gradient(ellipse 80% 50% at 50% 100%, rgba(14,165,233,0.20) 0%, transparent 60%)"></div>
+  <div class="absolute inset-0 opacity-50" style="background:radial-gradient(ellipse 80% 50% at 50% 100%, rgba(141,180,226,0.20) 0%, transparent 60%)"></div>
   <div class="relative z-10 w-full max-w-[1280px] mx-auto px-6 md:px-12 pt-32 pb-16">
     <div class="flex items-center gap-3 mb-6">
       <a href="index.html" class="text-[12px] text-white/60 hover:text-white">Home</a>
@@ -431,7 +432,7 @@
 </section>
 
 <!-- Signs you need a resurface -->
-<section class="py-20 md:py-28 px-6 md:px-12 bg-[#1F2937]">
+<section class="py-20 md:py-28 px-6 md:px-12 bg-[#1C2E52]">
   <div class="max-w-[1280px] mx-auto">
     <div class="mb-14 reveal max-w-2xl">
       <p class="accent-text text-[12px] font-semibold uppercase tracking-wider mb-3">When To Resurface</p>
@@ -440,43 +441,43 @@
     </div>
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
       <div class="card rounded-lg p-6 reveal">
-        <div class="w-12 h-12 rounded-md bg-[#0EA5E9]/15 flex items-center justify-center mb-4">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="2"><path d="M3 12h18M12 3v18"/></svg>
+        <div class="w-12 h-12 rounded-md bg-[#8DB4E2]/15 flex items-center justify-center mb-4">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8DB4E2" stroke-width="2"><path d="M3 12h18M12 3v18"/></svg>
         </div>
         <h3 class="text-lg font-bold mb-2">Cracks in the surface</h3>
         <p class="text-white/65 text-sm leading-relaxed">Hairline cracks are normal. Wider cracks (1/8" or more) catch balls, trip players, and let water in. The longer you wait, the worse they get.</p>
       </div>
       <div class="card rounded-lg p-6 reveal">
-        <div class="w-12 h-12 rounded-md bg-[#0EA5E9]/15 flex items-center justify-center mb-4">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12c4 4 8 4 10 0s6 4 10 0"/></svg>
+        <div class="w-12 h-12 rounded-md bg-[#8DB4E2]/15 flex items-center justify-center mb-4">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8DB4E2" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12c4 4 8 4 10 0s6 4 10 0"/></svg>
         </div>
         <h3 class="text-lg font-bold mb-2">Faded color &amp; lines</h3>
         <p class="text-white/65 text-sm leading-relaxed">Sun and rain wear out acrylic surfaces. If your blue is more gray and your lines are barely visible, it's time.</p>
       </div>
       <div class="card rounded-lg p-6 reveal">
-        <div class="w-12 h-12 rounded-md bg-[#0EA5E9]/15 flex items-center justify-center mb-4">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="2"><path d="M3 18h18M6 14l3-8 3 5 3-3 3 6"/></svg>
+        <div class="w-12 h-12 rounded-md bg-[#8DB4E2]/15 flex items-center justify-center mb-4">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8DB4E2" stroke-width="2"><path d="M3 18h18M6 14l3-8 3 5 3-3 3 6"/></svg>
         </div>
         <h3 class="text-lg font-bold mb-2">Surface peeling or flaking</h3>
         <p class="text-white/65 text-sm leading-relaxed">When acrylic starts peeling up, the surface has lost its bond. Resurfacing locks down a fresh layer that bonds properly.</p>
       </div>
       <div class="card rounded-lg p-6 reveal">
-        <div class="w-12 h-12 rounded-md bg-[#0EA5E9]/15 flex items-center justify-center mb-4">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="2"><path d="M12 2L4 14h7l-2 8 9-14h-7l1-6z"/></svg>
+        <div class="w-12 h-12 rounded-md bg-[#8DB4E2]/15 flex items-center justify-center mb-4">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8DB4E2" stroke-width="2"><path d="M12 2L4 14h7l-2 8 9-14h-7l1-6z"/></svg>
         </div>
         <h3 class="text-lg font-bold mb-2">Moss &amp; mildew buildup</h3>
         <p class="text-white/65 text-sm leading-relaxed">Pacific Northwest courts grow moss. We power wash, treat for moss, and seal — and we can recommend ongoing prevention.</p>
       </div>
       <div class="card rounded-lg p-6 reveal">
-        <div class="w-12 h-12 rounded-md bg-[#0EA5E9]/15 flex items-center justify-center mb-4">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="2"><path d="M3 12l3-3 4 4 6-6 5 5"/></svg>
+        <div class="w-12 h-12 rounded-md bg-[#8DB4E2]/15 flex items-center justify-center mb-4">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8DB4E2" stroke-width="2"><path d="M3 12l3-3 4 4 6-6 5 5"/></svg>
         </div>
         <h3 class="text-lg font-bold mb-2">Low spots &amp; standing water</h3>
         <p class="text-white/65 text-sm leading-relaxed">Puddles after rain? The surface has settled or worn unevenly. We can patch and re-level before recoating.</p>
       </div>
       <div class="card rounded-lg p-6 reveal">
-        <div class="w-12 h-12 rounded-md bg-[#0EA5E9]/15 flex items-center justify-center mb-4">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        <div class="w-12 h-12 rounded-md bg-[#8DB4E2]/15 flex items-center justify-center mb-4">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8DB4E2" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
         </div>
         <h3 class="text-lg font-bold mb-2">It's been 5+ years</h3>
         <p class="text-white/65 text-sm leading-relaxed">Even if it looks okay, regular resurfacing every 5-8 years prevents bigger problems and keeps the playing surface consistent.</p>
@@ -578,7 +579,7 @@
 </section>
 
 <!-- Pricing -->
-<section class="py-20 md:py-28 px-6 md:px-12 bg-[#1F2937]">
+<section class="py-20 md:py-28 px-6 md:px-12 bg-[#1C2E52]">
   <div class="max-w-[1280px] mx-auto reveal">
     <div class="mb-14 max-w-2xl">
       <p class="accent-text text-[12px] font-semibold uppercase tracking-wider mb-3">What It Costs</p>
@@ -659,7 +660,7 @@
 <!-- CTA -->
 <section class="nwsc-faq py-20 md:py-28 px-6 md:px-12">
 <style>
-  .nwsc-faq { background-color: #1F2937; }
+  .nwsc-faq { background-color: #1C2E52; }
   .nwsc-faq h3 { color: #fff; font-weight: 700; font-size: 17px; margin-bottom: 8px; line-height: 1.35; }
   .nwsc-faq p { color: rgba(255,255,255,0.72); font-size: 15px; line-height: 1.7; }
   .nwsc-faq .nwsc-faq-item { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 22px; }
@@ -699,16 +700,16 @@
   </div>
 </section>
 
-<section class="py-16 md:py-20 px-6 md:px-12" style="background-color:#111827">
+<section class="py-16 md:py-20 px-6 md:px-12" style="background-color:#15233F">
   <div class="max-w-[1280px] mx-auto">
     <h2 class="text-white font-bold tracking-tight mb-6" style="font-size:clamp(1.4rem, 2.5vw, 1.9rem)">Related services</h2>
     <ul class="space-y-3 max-w-3xl text-[15px]">
-        <li class="text-white/70 leading-relaxed"><a href="case-study-court-resurfacing-whatcom-county.html" class="text-[#0EA5E9] hover:underline font-semibold">see a real resurface, start to finish</a> — a peeling lakeside pickleball and basketball court in Whatcom County, redone in 3.5 days.</li>
-        <li class="text-white/70 leading-relaxed"><a href="tennis-court-repair.html" class="text-[#0EA5E9] hover:underline font-semibold">tennis court repair</a> — cracks, low spots, peeling surfaces, net posts, and lines.</li>
-        <li class="text-white/70 leading-relaxed"><a href="new-construction.html" class="text-[#0EA5E9] hover:underline font-semibold">new court construction</a> — when a court is past the point where resurfacing makes sense.</li>
-        <li class="text-white/70 leading-relaxed"><a href="conversions.html" class="text-[#0EA5E9] hover:underline font-semibold">converting a tennis court to pickleball</a> — a good pairing with resurfacing, since the surface is coming up anyway.</li>
-        <li class="text-white/70 leading-relaxed"><a href="process.html" class="text-[#0EA5E9] hover:underline font-semibold">our four-phase process</a> — for what actually happens between the crack repair and the final stripe.</li>
-        <li class="text-white/70 leading-relaxed"><a href="calculator.html" class="text-[#0EA5E9] hover:underline font-semibold">the cost calculator</a> — for a ballpark figure on your square footage.</li>
+        <li class="text-white/70 leading-relaxed"><a href="case-study-court-resurfacing-whatcom-county.html" class="text-[#8DB4E2] hover:underline font-semibold">see a real resurface, start to finish</a> — a peeling lakeside pickleball and basketball court in Whatcom County, redone in 3.5 days.</li>
+        <li class="text-white/70 leading-relaxed"><a href="tennis-court-repair.html" class="text-[#8DB4E2] hover:underline font-semibold">tennis court repair</a> — cracks, low spots, peeling surfaces, net posts, and lines.</li>
+        <li class="text-white/70 leading-relaxed"><a href="new-construction.html" class="text-[#8DB4E2] hover:underline font-semibold">new court construction</a> — when a court is past the point where resurfacing makes sense.</li>
+        <li class="text-white/70 leading-relaxed"><a href="conversions.html" class="text-[#8DB4E2] hover:underline font-semibold">converting a tennis court to pickleball</a> — a good pairing with resurfacing, since the surface is coming up anyway.</li>
+        <li class="text-white/70 leading-relaxed"><a href="process.html" class="text-[#8DB4E2] hover:underline font-semibold">our four-phase process</a> — for what actually happens between the crack repair and the final stripe.</li>
+        <li class="text-white/70 leading-relaxed"><a href="calculator.html" class="text-[#8DB4E2] hover:underline font-semibold">the cost calculator</a> — for a ballpark figure on your square footage.</li>
     </ul>
     <p class="text-white/50 text-[14px] leading-relaxed mt-8 max-w-3xl">We work throughout the Puget Sound region, from Whatcom County and the San Juan Islands down to Seattle, Tacoma, and Olympia, including <a href="bellingham-wa.html" class="text-white/70 hover:text-white underline underline-offset-2">Bellingham</a>, <a href="lynden-wa.html" class="text-white/70 hover:text-white underline underline-offset-2">Lynden</a>, <a href="ferndale-wa.html" class="text-white/70 hover:text-white underline underline-offset-2">Ferndale</a>, Blaine, <a href="mount-vernon-wa.html" class="text-white/70 hover:text-white underline underline-offset-2">Mount Vernon</a>, <a href="burlington-wa.html" class="text-white/70 hover:text-white underline underline-offset-2">Burlington</a>, <a href="anacortes-wa.html" class="text-white/70 hover:text-white underline underline-offset-2">Anacortes</a>, <a href="oak-harbor-wa.html" class="text-white/70 hover:text-white underline underline-offset-2">Oak Harbor</a>, Stanwood, <a href="marysville-wa.html" class="text-white/70 hover:text-white underline underline-offset-2">Marysville</a>, and <a href="friday-harbor-wa.html" class="text-white/70 hover:text-white underline underline-offset-2">Friday Harbor</a>. Site visits are free anywhere in that range.</p>
   </div>
@@ -720,23 +721,23 @@
      the homepage or calculator forms. -->
 <section id="contact" class="nwsc-quote py-20 md:py-28 px-6 md:px-12">
 <style>
-  .nwsc-quote { background-color: #111827; border-top: 1px solid rgba(255,255,255,0.1); }
-  .nwsc-quote .nwsc-card { background-color: #1F2937; border: 1px solid rgba(255,255,255,0.15); }
+  .nwsc-quote { background-color: #15233F; border-top: 1px solid rgba(255,255,255,0.1); }
+  .nwsc-quote .nwsc-card { background-color: #1C2E52; border: 1px solid rgba(255,255,255,0.15); }
   .nwsc-quote label { display: block; font-size: 11px; font-weight: 600; letter-spacing: .06em;
     text-transform: uppercase; color: rgba(255,255,255,0.7); margin-bottom: 6px; }
   .nwsc-quote input[type=text], .nwsc-quote input[type=email], .nwsc-quote input[type=tel] {
-    width: 100%; background-color: #111827; border: 1px solid rgba(255,255,255,0.15);
+    width: 100%; background-color: #15233F; border: 1px solid rgba(255,255,255,0.15);
     border-radius: 6px; padding: 12px 16px; color: #fff; outline: none; transition: border-color .2s; }
-  .nwsc-quote input:focus { border-color: #0EA5E9; }
-  .nwsc-quote .nwsc-submit { width: 100%; background-color: #0EA5E9; color: #0B1220;
+  .nwsc-quote input:focus { border-color: #8DB4E2; }
+  .nwsc-quote .nwsc-submit { width: 100%; background-color: #2F6DB5; color: #FFFFFF;
     border: none; border-radius: 6px; padding: 16px 32px; font-size: 14px; font-weight: 600;
     cursor: pointer; transition: background-color .2s; }
-  .nwsc-quote .nwsc-submit:hover { background-color: #38BDF8; }
+  .nwsc-quote .nwsc-submit:hover { background-color: #3B7DCB; }
   .nwsc-quote .nwsc-submit:disabled { opacity: .6; cursor: default; }
   .nwsc-quote .nwsc-call { display: inline-block; border: 2px solid rgba(255,255,255,0.25);
     color: #fff; border-radius: 6px; padding: 13px 28px; font-size: 14px; font-weight: 600;
     text-decoration: none; transition: border-color .2s, color .2s; }
-  .nwsc-quote .nwsc-call:hover { border-color: #0EA5E9; color: #0EA5E9; }
+  .nwsc-quote .nwsc-call:hover { border-color: #8DB4E2; color: #8DB4E2; }
   @media (prefers-reduced-motion: reduce) { .nwsc-quote * { transition: none !important; } }
 </style>
   <div class="max-w-[1280px] mx-auto grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
@@ -801,7 +802,7 @@
 
 </main>
 
-<footer class="py-10 px-6 border-t border-white/10 bg-[#111827]">
+<footer class="py-10 px-6 border-t border-white/10 bg-[#15233F]">
     <nav class="max-w-[1280px] mx-auto flex flex-wrap justify-center gap-x-6 gap-y-2 pb-6 mb-6 border-b border-white/10" aria-label="Footer">
       <a href="services.html" class="text-[11px] text-white/50 hover:text-white transition-colors">All Services</a>
       <a href="new-construction.html" class="text-[11px] text-white/50 hover:text-white transition-colors">New Construction</a>
@@ -835,13 +836,7 @@
     </nav>
   <div class="max-w-[1280px] mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
     <div class="flex items-center gap-3">
-      <svg width="22" height="22" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <circle cx="16" cy="16" r="16" fill="#1F5FA6"/><rect x="6.9" y="9.6" width="18.2" height="12.8" fill="none" stroke="#FFFFFF" stroke-width="2.7"/><line x1="16" y1="9.6" x2="16" y2="22.4" stroke="#FFFFFF" stroke-width="2.7"/>
-      </svg>
-      <div class="flex flex-col leading-tight">
-        <span class="text-[13px] font-bold text-white">North West Sport Courts</span>
-        <span class="text-[11px] text-white/50">Lynden, WA &middot; <a href="tel:+13605048647" class="hover:text-white">(360) 504-8647</a> &middot; <a href="mailto:estimating@nwsportcourts.com" class="hover:text-white">estimating@nwsportcourts.com</a></span>
-      </div>
+      <div class="flex flex-col gap-3 items-center md:items-start"><span class="nwsc-lockup"><img src="/assets/brand/nwsc-mark-reverse.webp" alt="" class="nwsc-mark" width="75" height="40" style="height:40px;width:auto"><span class="nwsc-wordmark" style="font-size:16px">North West<br>Sport Courts</span></span><span class="text-[11px] text-white/50">Lynden, WA &middot; <a href="tel:+13605048647" class="hover:text-white">(360) 504-8647</a> &middot; <a href="mailto:estimating@nwsportcourts.com" class="hover:text-white">estimating@nwsportcourts.com</a></span></div>
     </div>
     <div class="text-center md:text-right">
       <p class="text-[11px] text-white/50 mb-1">Serving the Puget Sound region, from Whatcom County to Olympia &middot; <a href="https://g.page/r/CfLVwxdPLCObEBM" target="_blank" rel="noopener" class="hover:text-white underline underline-offset-2">Google Business Profile</a> &middot; <a href="https://g.page/r/CfLVwxdPLCObEBM/review" target="_blank" rel="noopener" class="hover:text-white underline underline-offset-2">Leave us a review</a></p>

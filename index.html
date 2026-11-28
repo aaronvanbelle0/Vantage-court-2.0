@@ -18,7 +18,7 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <meta name="theme-color" content="#1F5FA6" />
+  <meta name="theme-color" content="#15233F" />
   <meta name="description" content="We build and resurface pickleball, tennis, and basketball courts across the Puget Sound region, from Bellingham to Seattle, Tacoma, and Olympia. Durable surfaces, fair pricing." />
   <meta name="author" content="North West Sport Courts" />
   <meta name="robots" content="index, follow" />
@@ -36,34 +36,36 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --color-bg:           #1F2937;
-      --color-bg-deep:      #111827;
-      --color-surface:      #374151;
-      --color-accent:       #0EA5E9;
-      --color-accent-hover: #38BDF8;
+      --color-bg:           #1C2E52;
+      --color-bg-deep:      #15233F;
+      --color-surface:      #2A3F66;
+      --color-accent:       #8DB4E2;
+      --color-accent-hover: #B5CFEE;
+      --color-cta:          #2F6DB5;
+      --color-cta-hover:    #3B7DCB;
       --color-text:         #FFFFFF;
       --color-border:       rgba(255,255,255,0.12);
     }
-    body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; background-color: var(--color-bg-deep); color: white; }
+    body { font-family: 'Barlow', sans-serif; scroll-behavior: smooth; background-color: var(--color-bg-deep); color: white; }
     .backdrop-blur-xl { backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px); }
     .reveal { opacity: 0; transform: translateY(20px); transition: all 0.6s ease-out; }
     .reveal.active { opacity: 1; transform: translateY(0); }
-    .btn-primary { background-color: var(--color-accent); color: #0B1220; }
-    .btn-primary:hover { background-color: var(--color-accent-hover); }
+    .btn-primary { background-color: var(--color-cta); color: #FFFFFF; }
+    .btn-primary:hover { background-color: var(--color-cta-hover); }
     .btn-secondary { border: 2px solid rgba(255,255,255,0.25); color: #FFFFFF; }
     .btn-secondary:hover { border-color: var(--color-accent); color: var(--color-accent); }
     .accent-text { color: var(--color-accent); }
     .accent-line { background-color: var(--color-accent); }
     .focus-accent:focus { border-color: var(--color-accent) !important; }
-    .card { background-color: #1F2937; border: 1px solid var(--color-border); transition: border-color 0.2s; }
+    .card { background-color: #1C2E52; border: 1px solid var(--color-border); transition: border-color 0.2s; }
     .card:hover { border-color: var(--color-accent); }
     details summary::-webkit-details-marker { display: none; }
     /* Hero background */
     .hero-bg {
-      background-image: linear-gradient(rgba(17,24,39,0.85), rgba(17,24,39,0.75)), url('tennis.avif');
+      background-image: linear-gradient(rgba(21,35,63,0.85), rgba(21,35,63,0.75)), url('tennis.avif');
       background-size: cover;
       background-position: center;
       background-attachment: scroll;
@@ -75,7 +77,7 @@
       left: 0;
       right: 0;
       z-index: 60;
-      background: #111827;
+      background: #15233F;
       border-top: 1px solid rgba(255,255,255,0.15);
       padding: 12px;
       display: grid;
@@ -95,8 +97,8 @@
       text-decoration: none;
       transition: all 0.15s;
     }
-    .mobile-cta .cta-call { background: var(--color-accent); color: #0B1220; }
-    .mobile-cta .cta-call:active { background: var(--color-accent-hover); }
+    .mobile-cta .cta-call { background: var(--color-cta); color: #FFFFFF; }
+    .mobile-cta .cta-call:active { background: var(--color-cta-hover); }
     .mobile-cta .cta-email { background: transparent; color: #FFFFFF; border: 2px solid rgba(255,255,255,0.25); }
     .mobile-cta .cta-email:active { border-color: var(--color-accent); }
     /* Add bottom padding on mobile so content isn't hidden by the bar */
@@ -114,7 +116,7 @@
       left: 50%;
       transform: translateX(-50%) translateY(-8px);
       min-width: 240px;
-      background: #1F2937;
+      background: #1C2E52;
       border: 1px solid rgba(255,255,255,0.15);
       border-radius: 12px;
       padding: 8px;
@@ -139,8 +141,8 @@
       color: rgba(255,255,255,0.85);
       transition: all 0.12s;
     }
-    .nav-dropdown-menu a:hover { background: rgba(14,165,233,0.12); color: #0EA5E9; }
-    .nav-dropdown-menu a.active { color: #0EA5E9; background: rgba(14,165,233,0.10); }
+    .nav-dropdown-menu a:hover { background: rgba(141,180,226,0.12); color: #8DB4E2; }
+    .nav-dropdown-menu a.active { color: #8DB4E2; background: rgba(141,180,226,0.10); }
     .nav-dropdown-menu .menu-desc {
       display: block;
       font-size: 11px;
@@ -148,18 +150,18 @@
       margin-top: 2px;
       font-weight: 400;
     }
-    .nav-dropdown-menu a:hover .menu-desc { color: rgba(14,165,233,0.65); }
+    .nav-dropdown-menu a:hover .menu-desc { color: rgba(141,180,226,0.65); }
     .nav-chevron { transition: transform 0.18s; }
     .nav-dropdown:hover .nav-chevron,
     .nav-dropdown.open .nav-chevron { transform: rotate(180deg); }
     .nav-link-active { color: #FFFFFF; font-weight: 600; }
-    .nav-link-active-accent { color: #0EA5E9; font-weight: 600; }
+    .nav-link-active-accent { color: #8DB4E2; font-weight: 600; }
 
     /* Mobile menu */
     .mobile-menu {
       position: fixed;
       top: 0; left: 0; right: 0; bottom: 0;
-      background: #111827;
+      background: #15233F;
       z-index: 80;
       padding: 20px;
       overflow-y: auto;
@@ -183,12 +185,20 @@
       border-bottom: 1px solid rgba(255,255,255,0.05);
     }
     .mobile-menu-sub:last-child { border-bottom: none; }
-    .mobile-menu-link.active { color: #0EA5E9; }
-    .mobile-menu-sub.active { color: #0EA5E9; }
+    .mobile-menu-link.active { color: #8DB4E2; }
+    .mobile-menu-sub.active { color: #8DB4E2; }
     @media (min-width: 768px) {
       .mobile-menu, .mobile-menu-trigger { display: none !important; }
     }
 
+  
+    /* NWSC brand guide v1.0 (Nov 2026) */
+    h1, h2, h3, .font-display { font-family: 'Barlow Semi Condensed', 'Barlow', sans-serif; }
+    h1, h2 { text-transform: uppercase; letter-spacing: 0 !important; }
+    .uppercase.tracking-wider, .uppercase.tracking-widest { font-family: 'Barlow Semi Condensed', 'Barlow', sans-serif; font-weight: 600; letter-spacing: 0.14em; }
+    .nwsc-lockup { display: flex; align-items: center; gap: 10px; }
+    .nwsc-mark { display: block; flex-shrink: 0; }
+    .nwsc-wordmark { font-family: 'Barlow Semi Condensed', 'Barlow', sans-serif; font-weight: 700; text-transform: uppercase; line-height: 0.95; color: #FFFFFF; border-left: 2px solid rgba(255,255,255,0.85); padding-left: 10px; letter-spacing: 0; }
   </style>
   <script type="application/ld+json">
 {
@@ -262,7 +272,7 @@
           "name": "Clallam County, WA"
         }
       ],
-      "logo": "https://nwsportcourts.com/favicon-512.png",
+      "logo": "https://nwsportcourts.com/assets/brand/nwsc-logo-stacked.png",
       "sameAs": [
       "https://g.page/r/CfLVwxdPLCObEBM",
       "https://www.facebook.com/1326536603885682",
@@ -294,15 +304,9 @@
 <body class="antialiased">
 
 <header class="fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[min(96%,1180px)]">
-  <nav class="flex items-center justify-between px-4 md:px-8 py-3.5 rounded-lg border border-white/10 bg-[#1F2937]/85 backdrop-blur-xl" aria-label="Main">
+  <nav class="flex items-center justify-between px-4 md:px-8 py-3.5 rounded-lg border border-white/10 bg-[#1C2E52]/85 backdrop-blur-xl" aria-label="Main">
     <a href="index.html" class="flex items-center gap-3">
-      <svg width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <circle cx="16" cy="16" r="16" fill="#1F5FA6"/><rect x="6.9" y="9.6" width="18.2" height="12.8" fill="none" stroke="#FFFFFF" stroke-width="2.7"/><line x1="16" y1="9.6" x2="16" y2="22.4" stroke="#FFFFFF" stroke-width="2.7"/>
-      </svg>
-      <div class="flex flex-col leading-tight">
-        <span class="text-[13px] md:text-[14px] font-bold text-white">North West Sport Courts</span>
-        <span class="hidden md:block text-[10px] text-white/60">Bellingham &middot; Seattle &middot; Tacoma</span>
-      </div>
+      <span class="nwsc-lockup"><img src="/assets/brand/nwsc-mark-reverse.webp" alt="" class="nwsc-mark" width="67" height="36" style="height:36px;width:auto"><span class="nwsc-wordmark" style="font-size:15px">North West<br>Sport Courts</span></span>
     </a>
 
     <!-- Desktop nav -->
@@ -368,10 +372,7 @@
 <div id="mobile-menu" class="mobile-menu" role="dialog" aria-modal="true" aria-label="Site menu">
   <div class="flex items-center justify-between mb-6">
     <a href="index.html" class="flex items-center gap-3">
-      <svg width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <circle cx="16" cy="16" r="16" fill="#1F5FA6"/><rect x="6.9" y="9.6" width="18.2" height="12.8" fill="none" stroke="#FFFFFF" stroke-width="2.7"/><line x1="16" y1="9.6" x2="16" y2="22.4" stroke="#FFFFFF" stroke-width="2.7"/>
-      </svg>
-      <span class="text-[14px] font-bold text-white">North West Sport Courts</span>
+      <span class="nwsc-lockup"><img src="/assets/brand/nwsc-mark-reverse.webp" alt="" class="nwsc-mark" width="60" height="32" style="height:32px;width:auto"><span class="nwsc-wordmark" style="font-size:14px">North West<br>Sport Courts</span></span>
     </a>
     <button class="flex items-center justify-center w-9 h-9 rounded-md border border-white/15" type="button" aria-label="Close menu" onclick="document.getElementById('mobile-menu').classList.remove('open')">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
@@ -406,7 +407,7 @@
 <main>
 
 <section id="top" class="hero-bg relative min-h-screen flex items-center overflow-hidden">
-  <div class="absolute inset-0 opacity-50" style="background:radial-gradient(ellipse 80% 50% at 50% 100%, rgba(14,165,233,0.20) 0%, transparent 60%)"></div>
+  <div class="absolute inset-0 opacity-50" style="background:radial-gradient(ellipse 80% 50% at 50% 100%, rgba(141,180,226,0.20) 0%, transparent 60%)"></div>
   <div class="relative z-10 w-full max-w-[1280px] mx-auto px-6 md:px-12 pt-24 md:pt-32 pb-12">
     <!-- Two-column hero: the quote form sits above the fold rather than at the
          bottom of the page. Paid traffic lands here, and previously had to
@@ -421,7 +422,7 @@
       <span class="h-1 w-10 accent-line rounded-full"></span>
       <h1 class="text-[12px] font-semibold text-white/80 uppercase tracking-wider">Sport Court Builder &middot; Bellingham, Lynden &amp; NW Washington</h1>
     </div>
-    <p class="text-white font-bold leading-[1.05] tracking-tight mb-5 md:mb-8" style="font-size:clamp(2.125rem, 5vw, 3.75rem); text-shadow: 0 2px 20px rgba(0,0,0,0.5)">
+    <p class="font-display uppercase text-white font-bold leading-[1.02] mb-5 md:mb-8" style="font-size:clamp(2.125rem, 5vw, 3.75rem); text-shadow: 0 2px 20px rgba(0,0,0,0.5)">
       Sport courts built to last.<br>
       <span class="accent-text">Done right the first time.</span>
     </p>
@@ -432,22 +433,22 @@
 
     <div class="order-2 lg:col-span-5 lg:order-2">
       <form id="hero-form" data-attribution action="https://formspree.io/f/xojrgdyq" method="POST"
-            class="bg-[#1F2937]/95 backdrop-blur-sm rounded-lg p-6 md:p-7 border border-white/15 shadow-2xl space-y-4">
+            class="bg-[#1C2E52]/95 backdrop-blur-sm rounded-lg p-6 md:p-7 border border-white/15 shadow-2xl space-y-4">
         <div>
           <p class="text-white font-bold text-xl mb-1">Get a free quote</p>
           <p class="text-white/60 text-[13px]">Three fields. We reply within one business day.</p>
         </div>
         <div>
           <label for="hero-name" class="block text-[11px] font-semibold text-white/70 uppercase tracking-wider mb-1.5">Name</label>
-          <input id="hero-name" type="text" name="name" autocomplete="name" class="w-full bg-[#111827] border border-white/15 rounded-md px-4 py-3 outline-none focus-accent transition" required>
+          <input id="hero-name" type="text" name="name" autocomplete="name" class="w-full bg-[#15233F] border border-white/15 rounded-md px-4 py-3 outline-none focus-accent transition" required>
         </div>
         <div>
           <label for="hero-email" class="block text-[11px] font-semibold text-white/70 uppercase tracking-wider mb-1.5">Email</label>
-          <input id="hero-email" type="email" name="email" autocomplete="email" class="w-full bg-[#111827] border border-white/15 rounded-md px-4 py-3 outline-none focus-accent transition" required>
+          <input id="hero-email" type="email" name="email" autocomplete="email" class="w-full bg-[#15233F] border border-white/15 rounded-md px-4 py-3 outline-none focus-accent transition" required>
         </div>
         <div>
           <label for="hero-phone" class="block text-[11px] font-semibold text-white/70 uppercase tracking-wider mb-1.5">Phone</label>
-          <input id="hero-phone" type="tel" name="phone" autocomplete="tel" class="w-full bg-[#111827] border border-white/15 rounded-md px-4 py-3 outline-none focus-accent transition" required>
+          <input id="hero-phone" type="tel" name="phone" autocomplete="tel" class="w-full bg-[#15233F] border border-white/15 rounded-md px-4 py-3 outline-none focus-accent transition" required>
         </div>
         <div class="form-status hidden text-sm"></div>
         <button type="submit" class="btn-primary w-full px-8 py-4 text-[14px] font-semibold rounded-md transition">Get My Free Quote</button>
@@ -482,16 +483,16 @@
 <!-- Project photo slider -->
 <section id="projects-slider" class="pc-wrap" aria-label="Photos of courts we've built">
   <style>
-    .pc-wrap{background:#1F2937;padding:56px 0 8px;overflow:hidden}
+    .pc-wrap{background:#1C2E52;padding:56px 0 8px;overflow:hidden}
     .pc-head{max-width:1280px;margin:0 auto 22px;padding:0 24px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
-    .pc-head p.k{color:#0EA5E9;font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;margin:0 0 6px}
+    .pc-head p.k{color:#8DB4E2;font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;margin:0 0 6px}
     .pc-head h2{color:#fff;font-weight:700;font-size:clamp(22px,3vw,32px);margin:0}
     .pc-btns{display:flex;gap:8px;flex-shrink:0}
     .pc-btn{width:42px;height:42px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.04);color:#fff;font-size:18px;cursor:pointer;transition:border-color .2s,color .2s}
-    .pc-btn:hover,.pc-btn:focus-visible{border-color:#0EA5E9;color:#0EA5E9;outline:none}
+    .pc-btn:hover,.pc-btn:focus-visible{border-color:#8DB4E2;color:#8DB4E2;outline:none}
     .pc-track{--pc-pad:max(24px,calc((100vw - 1280px)/2 + 24px));list-style:none;margin:0;padding:4px var(--pc-pad) 24px;scroll-padding-inline:var(--pc-pad);display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}
     .pc-track::-webkit-scrollbar{display:none}
-    .pc-slide{position:relative;flex:0 0 clamp(220px,24vw,300px);aspect-ratio:3/4;border-radius:10px;overflow:hidden;scroll-snap-align:start;background:#111827}
+    .pc-slide{position:relative;flex:0 0 clamp(220px,24vw,300px);aspect-ratio:3/4;border-radius:10px;overflow:hidden;scroll-snap-align:start;background:#15233F}
     .pc-slide img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s}
     .pc-slide:hover img{transform:scale(1.04)}
     .pc-cap{position:absolute;left:0;right:0;bottom:0;padding:36px 14px 12px;font-size:13px;font-weight:600;color:#fff;background:linear-gradient(to top,rgba(0,0,0,.8),transparent)}
@@ -540,26 +541,26 @@
   <style>
     .sa-layout{display:grid;grid-template-columns:1fr;gap:28px;align-items:start}
     @media (min-width:1024px){.sa-layout{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px}}
-    .sa-map{position:relative;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:#0F1B2D}
+    .sa-map{position:relative;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:#101B33}
     .sa-svg{display:block;width:100%;height:auto}
-    .sa-other{fill:#243041;stroke:#2F3B4E;stroke-width:.8}
-    .sa-served{fill:rgba(14,165,233,.30);stroke:#0EA5E9;stroke-width:1.2;transition:fill .2s}
-    .sa-served:hover{fill:rgba(14,165,233,.45)}
+    .sa-other{fill:#22355A;stroke:#2E4470;stroke-width:.8}
+    .sa-served{fill:rgba(47,109,181,.55);stroke:#8DB4E2;stroke-width:1.2;transition:fill .2s}
+    .sa-served:hover{fill:rgba(47,109,181,.75)}
     .sa-border{stroke:rgba(255,255,255,.35);stroke-width:1;stroke-dasharray:4 4}
     .sa-county{fill:rgba(255,255,255,.55);font:700 10px/1 Inter,system-ui,sans-serif;letter-spacing:.12em;text-anchor:middle}
     .sa-water{fill:rgba(125,180,230,.55);font:italic 500 11px/1 Inter,system-ui,sans-serif;text-anchor:middle}
-    .sa-town{fill:#fff;font:600 12px/1 Inter,system-ui,sans-serif;paint-order:stroke;stroke:#0F1B2D;stroke-width:3px}
+    .sa-town{fill:#fff;font:600 12px/1 Inter,system-ui,sans-serif;paint-order:stroke;stroke:#101B33;stroke-width:3px}
     .sa-town-hq{font-size:13px;font-weight:700}
     .sa-town-big{font-size:14px;font-weight:700}
     .sa-ref{fill:rgba(255,255,255,.5);font:500 10px/1 Inter,system-ui,sans-serif;letter-spacing:.06em}
-    .sa-dot{fill:#fff;stroke:#0EA5E9;stroke-width:2}
-    .sa-hq{fill:#0EA5E9;stroke:#fff;stroke-width:2}
+    .sa-dot{fill:#fff;stroke:#8DB4E2;stroke-width:2}
+    .sa-hq{fill:#C8613A;stroke:#fff;stroke-width:2}
     .sa-refdot{fill:rgba(255,255,255,.45)}
-    .sa-svg a:hover .sa-town,.sa-svg a:focus .sa-town{fill:#0EA5E9}
+    .sa-svg a:hover .sa-town,.sa-svg a:focus .sa-town{fill:#8DB4E2}
     .sa-legend{position:absolute;left:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:12px;padding:8px 12px;border-radius:8px;background:rgba(15,27,45,.85);font-size:11px;color:rgba(255,255,255,.8)}
     .sa-legend span{display:inline-flex;align-items:center;gap:6px}
-    .sa-sw{width:12px;height:12px;border-radius:3px;background:rgba(14,165,233,.35);border:1px solid #0EA5E9}
-    .sa-pin{width:10px;height:10px;border-radius:50%;background:#0EA5E9;border:2px solid #fff}
+    .sa-sw{width:12px;height:12px;border-radius:3px;background:rgba(141,180,226,.35);border:1px solid #8DB4E2}
+    .sa-pin{width:10px;height:10px;border-radius:50%;background:#8DB4E2;border:2px solid #fff}
     @media (max-width:640px){.sa-town{font-size:19px;stroke-width:4px}.sa-town-hq{font-size:20px}.sa-town-big{font-size:21px}.sa-county{font-size:15px}.sa-ref{font-size:15px}.sa-water{font-size:16px}.sa-legend{position:static;border-radius:0}}
     .sa-towns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
   </style>
@@ -571,7 +572,7 @@
     </div>
     <div class="sa-layout">
       <figure class="sa-map" style="margin:0">
-        <svg viewBox="0 0 620 953" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="sa-map-title" class="sa-svg"><title id="sa-map-title">Map of the Puget Sound region showing North West Sport Courts' service area, from Whatcom County south to Thurston County</title><defs><clipPath id="sa-clip"><rect width="100%" height="100%" rx="0"/></clipPath><radialGradient id="sa-glow"><stop offset="0" stop-color="#0EA5E9" stop-opacity=".55"/><stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/></radialGradient></defs><g clip-path="url(#sa-clip)"><rect width="620" height="953" fill="#0F1B2D"/><path d="M8,328L2,328L-10,334L-15,331L-15,76L8,100L12,106L8,111L5,115L5,118L7,119L13,117L15,119L16,125L16,134L14,140L7,135L1,133L-5,133L-10,134L-10,137L-3,143L17,155L27,168L28,171L27,177L24,183L24,190L31,201L31,208L30,214L24,227L25,233L32,230L44,217L42,210L43,196L42,190L55,183L44,174L44,168L52,165L57,165L65,168L67,173L67,179L69,185L69,190L68,193L79,224L82,240L85,247L95,258L99,265L101,273L99,285L95,289L79,295L55,276L50,280L42,299L32,304L30,316L19,328L21,335L14,338L8,335L8,328ZM95,207L84,190L86,193L86,190L84,184L94,198L101,201L101,205L99,210L95,207ZM92,109L99,111L110,121L111,131L113,134L120,134L129,136L131,142L129,145L126,146L109,143L94,132L93,129L93,118L90,114L90,111L92,109ZM173,123L163,127L155,134L150,132L138,133L125,123L125,112L121,107L119,106L119,102L125,103L132,109L143,115L169,118L173,121L173,123ZM22,88L14,80L10,72L8,63L8,48L12,58L35,75L56,97L53,98L49,97L39,88L36,94L37,96L44,104L76,128L71,136L64,137L49,131L57,144L57,148L54,151L47,154L41,155L37,154L33,150L27,146L22,136L21,130L22,124L26,119L26,116L19,110L15,102L14,94L22,88ZM27,53L-4,16L-10,12L-15,3L-15,-11L-12,-6L15,31L22,38L49,56L57,58L69,63L77,69L85,70L90,73L92,80L91,85L87,87L83,85L76,89L68,84L55,70L27,53ZM635,30L260,30L258,26L251,19L238,24L230,19L223,10L223,2L226,-5L225,-9L221,-12L214,-12L207,-12L201,-10L176,4L171,11L173,19L176,29L159,30L153,12L149,6L145,3L142,-0L147,-6L164,-22L635,-22L635,30Z" class="sa-other"/><path d="" class="sa-other"/><path d="" class="sa-other"/><path d="" class="sa-other"/><path d="" class="sa-other"/><path d="M34,690L34,806L38,806L39,885L125,884L124,923L138,924L138,976L-15,976L-15,690L34,690Z" class="sa-other"/><path d="M294,861L294,849L308,843L317,812L328,792L325,780L352,803L363,793L352,788L360,779L385,807L443,807L452,829L472,845L486,845L504,860L514,853L532,858L547,844L579,855L587,851L608,868L635,870L635,971L630,976L338,976L337,964L317,952L316,937L294,932L284,916L273,884L277,876L294,861ZM245,741L321,741L324,754L314,776L321,794L305,825L276,795L285,758L267,774L261,798L293,830L282,836L284,855L272,865L254,847L233,807L246,793L245,741Z" class="sa-served"><title>Pierce County</title></path><path d="M488,575L635,573L635,870L608,868L587,851L579,855L547,844L532,858L514,853L504,860L486,845L472,845L452,829L443,807L385,807L360,779L388,766L388,747L379,724L371,720L377,707L366,691L359,664L382,649L357,627L374,596L366,574L488,575ZM332,721L343,693L356,713L353,736L374,748L354,758L349,768L330,773L328,761L332,721Z" class="sa-served"><title>King County</title></path><path d="M290,213L311,229L293,239L290,229L290,213ZM338,186L635,187L635,342L372,341L363,328L333,311L319,293L320,278L289,290L281,278L286,260L272,267L275,252L301,241L315,247L324,266L345,263L334,222L352,219L358,206L338,186ZM272,202L285,220L268,233L263,213L272,202Z" class="sa-served"><title>Skagit County</title></path><path d="M201,445L201,534L34,534L34,528L-15,528L-15,404L8,414L18,407L29,414L55,411L67,423L112,423L146,395L143,405L166,421L174,438L192,431L210,433L207,445L201,445Z" class="sa-served"><title>Clallam County</title></path><path d="M34,528L34,534L201,534L201,445L207,445L222,453L223,476L234,474L237,453L222,440L222,425L235,414L258,410L261,422L245,435L256,455L263,452L265,434L276,428L285,467L268,471L280,487L289,517L303,525L294,535L277,534L279,550L261,564L251,607L236,611L248,567L242,561L221,600L217,620L192,651L76,650L34,651L34,690L-15,690L-15,528L34,528Z" class="sa-served"><title>Jefferson County</title></path><path d="M153,717L139,763L152,760L177,765L190,754L213,748L216,733L168,757L150,747L180,689L245,689L245,764L227,801L234,829L228,847L215,852L205,837L185,854L181,867L163,874L163,884L39,885L38,806L34,806L34,651L76,650L192,651L153,717Z" class="sa-served"><title>Mason County</title></path><path d="M204,121L241,141L232,144L208,137L192,119L204,121ZM182,151L185,164L164,161L182,151ZM132,196L153,196L156,207L172,220L190,223L171,197L210,155L223,156L263,178L243,197L254,223L252,247L241,256L245,283L223,287L207,268L198,273L174,268L141,245L134,215L124,208L132,196ZM134,170L153,191L121,175L115,166L134,170Z" class="sa-served"><title>San Juan County</title></path><path d="M275,142L303,186L284,170L268,147L275,142ZM635,187L338,186L330,155L338,138L324,127L306,129L294,145L304,162L284,147L292,125L281,115L272,120L271,95L248,75L260,67L254,53L241,47L258,26L456,26L560,28L635,27L635,187ZM175,26L179,37L161,38L159,26L175,26Z" class="sa-served"><title>Whatcom County</title></path><path d="M372,341L635,342L635,573L488,575L366,574L367,561L384,543L393,497L417,488L416,461L401,452L376,419L377,391L366,372L364,361L372,341Z" class="sa-served"><title>Snohomish County</title></path><path d="M163,884L163,874L181,867L185,854L205,837L215,852L242,842L253,867L277,876L273,884L284,916L294,932L316,937L317,952L337,964L338,976L138,976L138,924L124,923L125,884L163,884Z" class="sa-served"><title>Thurston County</title></path><path d="M366,372L350,370L353,380L342,390L352,416L372,435L373,449L345,416L332,415L324,392L327,363L346,353L364,361L366,372ZM268,338L284,316L286,295L303,290L310,298L310,316L331,331L334,341L318,348L300,343L299,354L285,367L270,370L273,379L298,375L309,391L318,423L314,429L324,467L333,457L328,431L338,432L356,454L373,459L380,495L372,518L357,513L344,480L321,489L323,478L303,461L306,425L301,403L281,405L278,393L254,373L268,338Z" class="sa-served"><title>Island County</title></path><path d="M245,741L245,689L180,689L195,660L229,631L260,621L263,593L280,565L314,538L304,501L328,516L343,588L319,588L322,604L334,609L330,631L337,638L337,658L322,673L321,688L337,694L327,712L321,741L245,741Z" class="sa-served"><title>Kitsap County</title></path><line x1="258" y1="26.9" x2="620" y2="26.9" class="sa-border"/><text x="610" y="19" text-anchor="end" class="sa-ref">BRITISH COLUMBIA</text><text x="530" y="103" class="sa-county">WHATCOM</text><text x="530" y="264" class="sa-county">SKAGIT</text><text x="545" y="461" class="sa-county">SNOHOMISH</text><text x="530" y="698" class="sa-county">KING</text><text x="500" y="886" class="sa-county">PIERCE</text><text x="162" y="161" class="sa-county">SAN JUAN</text><text x="344" y="403" class="sa-county">ISLAND</text><text x="261" y="618" class="sa-county">KITSAP</text><text x="171" y="537" class="sa-county">JEFFERSON</text><text x="66" y="483" class="sa-county">CLALLAM</text><text x="141" y="743" class="sa-county">MASON</text><text x="320" y="927" class="sa-county">THURSTON</text><text x="356" y="551" class="sa-water">Puget Sound</text><text x="207" y="645" class="sa-water">Hood Canal</text><text x="96" y="336" class="sa-water">Strait of</text><text x="96" y="358" class="sa-water">Juan de Fuca</text><a href="lynden-wa.html" aria-label="Lynden"><circle cx="349.8" cy="51.0" r="22" fill="url(#sa-glow)"/><circle cx="349.8" cy="51.0" r="6" class="sa-hq"/><text x="360.8" y="55.0" text-anchor="start" class="sa-town sa-town-hq">Lynden · Home base</text></a><a href="bellingham-wa.html" aria-label="Bellingham"><circle cx="341.8" cy="137.9" r="4" class="sa-dot"/><text x="350.8" y="141.9" text-anchor="start" class="sa-town">Bellingham</text></a><a href="ferndale-wa.html" aria-label="Ferndale"><circle cx="308.2" cy="95.6" r="4" class="sa-dot"/><text x="299.2" y="99.6" text-anchor="end" class="sa-town">Ferndale</text></a><a href="anacortes-wa.html" aria-label="Anacortes"><circle cx="301.7" cy="245.0" r="4" class="sa-dot"/><text x="292.7" y="249.0" text-anchor="end" class="sa-town">Anacortes</text></a><a href="friday-harbor-wa.html" aria-label="Friday Harbor"><circle cx="180.6" cy="235.3" r="4" class="sa-dot"/><text x="171.6" y="239.3" text-anchor="end" class="sa-town">Friday Harbor</text></a><a href="mount-vernon-wa.html" aria-label="Mount Vernon"><circle cx="385.1" cy="285.9" r="4" class="sa-dot"/><text x="394.1" y="289.9" text-anchor="start" class="sa-town">Mount Vernon</text></a><a href="oak-harbor-wa.html" aria-label="Oak Harbor"><circle cx="292.6" cy="343.2" r="4" class="sa-dot"/><text x="283.6" y="347.2" text-anchor="end" class="sa-town">Oak Harbor</text></a><circle cx="257.6" cy="422.1" r="4" class="sa-dot"/><text x="248.6" y="426.1" text-anchor="end" class="sa-town">Port Townsend</text><circle cx="56.9" cy="421.7" r="4" class="sa-dot"/><text x="52.9" y="441.7" text-anchor="start" class="sa-town">Port Angeles</text><circle cx="447.7" cy="385.5" r="4" class="sa-dot"/><text x="456.7" y="389.5" text-anchor="start" class="sa-town">Arlington</text><a href="marysville-wa.html" aria-label="Marysville"><circle cx="432.2" cy="451.3" r="4" class="sa-dot"/><text x="441.2" y="455.3" text-anchor="start" class="sa-town">Marysville</text></a><circle cx="424.7" cy="483.9" r="4" class="sa-dot"/><text x="433.7" y="487.9" text-anchor="start" class="sa-town">Everett</text><a href="seattle-wa.html" aria-label="Seattle"><circle cx="385.7" cy="650.8" r="5" class="sa-dot"/><text x="395.7" y="655.8" text-anchor="start" class="sa-town sa-town-big">Seattle</text></a><circle cx="448.8" cy="620.4" r="4" class="sa-dot"/><text x="457.8" y="624.4" text-anchor="start" class="sa-town">Redmond</text><circle cx="295.7" cy="668.2" r="4" class="sa-dot"/><text x="286.7" y="672.2" text-anchor="end" class="sa-town">Bremerton</text><circle cx="420.2" cy="705.9" r="4" class="sa-dot"/><text x="429.2" y="709.9" text-anchor="start" class="sa-town">Renton</text><circle cx="352.1" cy="808.9" r="5" class="sa-dot"/><text x="362.1" y="813.9" text-anchor="start" class="sa-town sa-town-big">Tacoma</text><circle cx="155.5" cy="825.8" r="4" class="sa-dot"/><text x="146.5" y="829.8" text-anchor="end" class="sa-town">Shelton</text><circle cx="215.4" cy="905.1" r="4" class="sa-dot"/><text x="224.4" y="909.1" text-anchor="start" class="sa-town">Olympia</text></g></svg>
+        <svg viewBox="0 0 620 953" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="sa-map-title" class="sa-svg"><title id="sa-map-title">Map of the Puget Sound region showing North West Sport Courts' service area, from Whatcom County south to Thurston County</title><defs><clipPath id="sa-clip"><rect width="100%" height="100%" rx="0"/></clipPath><radialGradient id="sa-glow"><stop offset="0" stop-color="#8DB4E2" stop-opacity=".55"/><stop offset="1" stop-color="#8DB4E2" stop-opacity="0"/></radialGradient></defs><g clip-path="url(#sa-clip)"><rect width="620" height="953" fill="#101B33"/><path d="M8,328L2,328L-10,334L-15,331L-15,76L8,100L12,106L8,111L5,115L5,118L7,119L13,117L15,119L16,125L16,134L14,140L7,135L1,133L-5,133L-10,134L-10,137L-3,143L17,155L27,168L28,171L27,177L24,183L24,190L31,201L31,208L30,214L24,227L25,233L32,230L44,217L42,210L43,196L42,190L55,183L44,174L44,168L52,165L57,165L65,168L67,173L67,179L69,185L69,190L68,193L79,224L82,240L85,247L95,258L99,265L101,273L99,285L95,289L79,295L55,276L50,280L42,299L32,304L30,316L19,328L21,335L14,338L8,335L8,328ZM95,207L84,190L86,193L86,190L84,184L94,198L101,201L101,205L99,210L95,207ZM92,109L99,111L110,121L111,131L113,134L120,134L129,136L131,142L129,145L126,146L109,143L94,132L93,129L93,118L90,114L90,111L92,109ZM173,123L163,127L155,134L150,132L138,133L125,123L125,112L121,107L119,106L119,102L125,103L132,109L143,115L169,118L173,121L173,123ZM22,88L14,80L10,72L8,63L8,48L12,58L35,75L56,97L53,98L49,97L39,88L36,94L37,96L44,104L76,128L71,136L64,137L49,131L57,144L57,148L54,151L47,154L41,155L37,154L33,150L27,146L22,136L21,130L22,124L26,119L26,116L19,110L15,102L14,94L22,88ZM27,53L-4,16L-10,12L-15,3L-15,-11L-12,-6L15,31L22,38L49,56L57,58L69,63L77,69L85,70L90,73L92,80L91,85L87,87L83,85L76,89L68,84L55,70L27,53ZM635,30L260,30L258,26L251,19L238,24L230,19L223,10L223,2L226,-5L225,-9L221,-12L214,-12L207,-12L201,-10L176,4L171,11L173,19L176,29L159,30L153,12L149,6L145,3L142,-0L147,-6L164,-22L635,-22L635,30Z" class="sa-other"/><path d="" class="sa-other"/><path d="" class="sa-other"/><path d="" class="sa-other"/><path d="" class="sa-other"/><path d="M34,690L34,806L38,806L39,885L125,884L124,923L138,924L138,976L-15,976L-15,690L34,690Z" class="sa-other"/><path d="M294,861L294,849L308,843L317,812L328,792L325,780L352,803L363,793L352,788L360,779L385,807L443,807L452,829L472,845L486,845L504,860L514,853L532,858L547,844L579,855L587,851L608,868L635,870L635,971L630,976L338,976L337,964L317,952L316,937L294,932L284,916L273,884L277,876L294,861ZM245,741L321,741L324,754L314,776L321,794L305,825L276,795L285,758L267,774L261,798L293,830L282,836L284,855L272,865L254,847L233,807L246,793L245,741Z" class="sa-served"><title>Pierce County</title></path><path d="M488,575L635,573L635,870L608,868L587,851L579,855L547,844L532,858L514,853L504,860L486,845L472,845L452,829L443,807L385,807L360,779L388,766L388,747L379,724L371,720L377,707L366,691L359,664L382,649L357,627L374,596L366,574L488,575ZM332,721L343,693L356,713L353,736L374,748L354,758L349,768L330,773L328,761L332,721Z" class="sa-served"><title>King County</title></path><path d="M290,213L311,229L293,239L290,229L290,213ZM338,186L635,187L635,342L372,341L363,328L333,311L319,293L320,278L289,290L281,278L286,260L272,267L275,252L301,241L315,247L324,266L345,263L334,222L352,219L358,206L338,186ZM272,202L285,220L268,233L263,213L272,202Z" class="sa-served"><title>Skagit County</title></path><path d="M201,445L201,534L34,534L34,528L-15,528L-15,404L8,414L18,407L29,414L55,411L67,423L112,423L146,395L143,405L166,421L174,438L192,431L210,433L207,445L201,445Z" class="sa-served"><title>Clallam County</title></path><path d="M34,528L34,534L201,534L201,445L207,445L222,453L223,476L234,474L237,453L222,440L222,425L235,414L258,410L261,422L245,435L256,455L263,452L265,434L276,428L285,467L268,471L280,487L289,517L303,525L294,535L277,534L279,550L261,564L251,607L236,611L248,567L242,561L221,600L217,620L192,651L76,650L34,651L34,690L-15,690L-15,528L34,528Z" class="sa-served"><title>Jefferson County</title></path><path d="M153,717L139,763L152,760L177,765L190,754L213,748L216,733L168,757L150,747L180,689L245,689L245,764L227,801L234,829L228,847L215,852L205,837L185,854L181,867L163,874L163,884L39,885L38,806L34,806L34,651L76,650L192,651L153,717Z" class="sa-served"><title>Mason County</title></path><path d="M204,121L241,141L232,144L208,137L192,119L204,121ZM182,151L185,164L164,161L182,151ZM132,196L153,196L156,207L172,220L190,223L171,197L210,155L223,156L263,178L243,197L254,223L252,247L241,256L245,283L223,287L207,268L198,273L174,268L141,245L134,215L124,208L132,196ZM134,170L153,191L121,175L115,166L134,170Z" class="sa-served"><title>San Juan County</title></path><path d="M275,142L303,186L284,170L268,147L275,142ZM635,187L338,186L330,155L338,138L324,127L306,129L294,145L304,162L284,147L292,125L281,115L272,120L271,95L248,75L260,67L254,53L241,47L258,26L456,26L560,28L635,27L635,187ZM175,26L179,37L161,38L159,26L175,26Z" class="sa-served"><title>Whatcom County</title></path><path d="M372,341L635,342L635,573L488,575L366,574L367,561L384,543L393,497L417,488L416,461L401,452L376,419L377,391L366,372L364,361L372,341Z" class="sa-served"><title>Snohomish County</title></path><path d="M163,884L163,874L181,867L185,854L205,837L215,852L242,842L253,867L277,876L273,884L284,916L294,932L316,937L317,952L337,964L338,976L138,976L138,924L124,923L125,884L163,884Z" class="sa-served"><title>Thurston County</title></path><path d="M366,372L350,370L353,380L342,390L352,416L372,435L373,449L345,416L332,415L324,392L327,363L346,353L364,361L366,372ZM268,338L284,316L286,295L303,290L310,298L310,316L331,331L334,341L318,348L300,343L299,354L285,367L270,370L273,379L298,375L309,391L318,423L314,429L324,467L333,457L328,431L338,432L356,454L373,459L380,495L372,518L357,513L344,480L321,489L323,478L303,461L306,425L301,403L281,405L278,393L254,373L268,338Z" class="sa-served"><title>Island County</title></path><path d="M245,741L245,689L180,689L195,660L229,631L260,621L263,593L280,565L314,538L304,501L328,516L343,588L319,588L322,604L334,609L330,631L337,638L337,658L322,673L321,688L337,694L327,712L321,741L245,741Z" class="sa-served"><title>Kitsap County</title></path><line x1="258" y1="26.9" x2="620" y2="26.9" class="sa-border"/><text x="610" y="19" text-anchor="end" class="sa-ref">BRITISH COLUMBIA</text><text x="530" y="103" class="sa-county">WHATCOM</text><text x="530" y="264" class="sa-county">SKAGIT</text><text x="545" y="461" class="sa-county">SNOHOMISH</text><text x="530" y="698" class="sa-county">KING</text><text x="500" y="886" class="sa-county">PIERCE</text><text x="162" y="161" class="sa-county">SAN JUAN</text><text x="344" y="403" class="sa-county">ISLAND</text><text x="261" y="618" class="sa-county">KITSAP</text><text x="171" y="537" class="sa-county">JEFFERSON</text><text x="66" y="483" class="sa-county">CLALLAM</text><text x="141" y="743" class="sa-county">MASON</text><text x="320" y="927" class="sa-county">THURSTON</text><text x="356" y="551" class="sa-water">Puget Sound</text><text x="207" y="645" class="sa-water">Hood Canal</text><text x="96" y="336" class="sa-water">Strait of</text><text x="96" y="358" class="sa-water">Juan de Fuca</text><a href="lynden-wa.html" aria-label="Lynden"><circle cx="349.8" cy="51.0" r="22" fill="url(#sa-glow)"/><circle cx="349.8" cy="51.0" r="6" class="sa-hq"/><text x="360.8" y="55.0" text-anchor="start" class="sa-town sa-town-hq">Lynden · Home base</text></a><a href="bellingham-wa.html" aria-label="Bellingham"><circle cx="341.8" cy="137.9" r="4" class="sa-dot"/><text x="350.8" y="141.9" text-anchor="start" class="sa-town">Bellingham</text></a><a href="ferndale-wa.html" aria-label="Ferndale"><circle cx="308.2" cy="95.6" r="4" class="sa-dot"/><text x="299.2" y="99.6" text-anchor="end" class="sa-town">Ferndale</text></a><a href="anacortes-wa.html" aria-label="Anacortes"><circle cx="301.7" cy="245.0" r="4" class="sa-dot"/><text x="292.7" y="249.0" text-anchor="end" class="sa-town">Anacortes</text></a><a href="friday-harbor-wa.html" aria-label="Friday Harbor"><circle cx="180.6" cy="235.3" r="4" class="sa-dot"/><text x="171.6" y="239.3" text-anchor="end" class="sa-town">Friday Harbor</text></a><a href="mount-vernon-wa.html" aria-label="Mount Vernon"><circle cx="385.1" cy="285.9" r="4" class="sa-dot"/><text x="394.1" y="289.9" text-anchor="start" class="sa-town">Mount Vernon</text></a><a href="oak-harbor-wa.html" aria-label="Oak Harbor"><circle cx="292.6" cy="343.2" r="4" class="sa-dot"/><text x="283.6" y="347.2" text-anchor="end" class="sa-town">Oak Harbor</text></a><circle cx="257.6" cy="422.1" r="4" class="sa-dot"/><text x="248.6" y="426.1" text-anchor="end" class="sa-town">Port Townsend</text><circle cx="56.9" cy="421.7" r="4" class="sa-dot"/><text x="52.9" y="441.7" text-anchor="start" class="sa-town">Port Angeles</text><circle cx="447.7" cy="385.5" r="4" class="sa-dot"/><text x="456.7" y="389.5" text-anchor="start" class="sa-town">Arlington</text><a href="marysville-wa.html" aria-label="Marysville"><circle cx="432.2" cy="451.3" r="4" class="sa-dot"/><text x="441.2" y="455.3" text-anchor="start" class="sa-town">Marysville</text></a><circle cx="424.7" cy="483.9" r="4" class="sa-dot"/><text x="433.7" y="487.9" text-anchor="start" class="sa-town">Everett</text><a href="seattle-wa.html" aria-label="Seattle"><circle cx="385.7" cy="650.8" r="5" class="sa-dot"/><text x="395.7" y="655.8" text-anchor="start" class="sa-town sa-town-big">Seattle</text></a><circle cx="448.8" cy="620.4" r="4" class="sa-dot"/><text x="457.8" y="624.4" text-anchor="start" class="sa-town">Redmond</text><circle cx="295.7" cy="668.2" r="4" class="sa-dot"/><text x="286.7" y="672.2" text-anchor="end" class="sa-town">Bremerton</text><circle cx="420.2" cy="705.9" r="4" class="sa-dot"/><text x="429.2" y="709.9" text-anchor="start" class="sa-town">Renton</text><circle cx="352.1" cy="808.9" r="5" class="sa-dot"/><text x="362.1" y="813.9" text-anchor="start" class="sa-town sa-town-big">Tacoma</text><circle cx="155.5" cy="825.8" r="4" class="sa-dot"/><text x="146.5" y="829.8" text-anchor="end" class="sa-town">Shelton</text><circle cx="215.4" cy="905.1" r="4" class="sa-dot"/><text x="224.4" y="909.1" text-anchor="start" class="sa-town">Olympia</text></g></svg>
         <figcaption class="sa-legend"><span><i class="sa-sw"></i>Service area</span><span><i class="sa-pin"></i>Lynden home base</span></figcaption>
       </figure>
     <div class="sa-towns">
@@ -585,13 +586,13 @@
       <a href="marysville-wa.html" class="card rounded-lg px-5 py-4 block"><span class="block font-bold text-white">Marysville</span><span class="block text-[12px] text-white/55 mt-0.5">Snohomish County</span></a>
       <a href="friday-harbor-wa.html" class="card rounded-lg px-5 py-4 block"><span class="block font-bold text-white">Friday Harbor</span><span class="block text-[12px] text-white/55 mt-0.5">San Juan Islands</span></a>
       <a href="seattle-wa.html" class="card rounded-lg px-5 py-4 block"><span class="block font-bold text-white">Seattle</span><span class="block text-[12px] text-white/55 mt-0.5">King County</span></a>
-      <a href="locations.html" class="rounded-lg px-5 py-4 block border border-dashed border-white/20 hover:border-[#0EA5E9] transition"><span class="block font-bold accent-text">All service areas &rarr;</span><span class="block text-[12px] text-white/55 mt-0.5">Tacoma, Olympia &amp; more</span></a>
+      <a href="locations.html" class="rounded-lg px-5 py-4 block border border-dashed border-white/20 hover:border-[#8DB4E2] transition"><span class="block font-bold accent-text">All service areas &rarr;</span><span class="block text-[12px] text-white/55 mt-0.5">Tacoma, Olympia &amp; more</span></a>
     </div>
   </div>
   </div>
 </section>
 
-<section id="services" class="py-24 md:py-32 px-6 md:px-12 bg-[#1F2937]">
+<section id="services" class="py-24 md:py-32 px-6 md:px-12 bg-[#1C2E52]">
   <div class="max-w-[1280px] mx-auto">
     <div class="mb-14 reveal max-w-2xl">
       <p class="accent-text text-[12px] font-semibold uppercase tracking-wider mb-3">What We Do</p>
@@ -600,8 +601,8 @@
     </div>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
       <div class="card rounded-lg p-8 reveal">
-        <div class="w-12 h-12 rounded-md bg-[#0EA5E9]/15 flex items-center justify-center mb-5">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12c3-2 6-2 9 0s6 2 9 0"/></svg>
+        <div class="w-12 h-12 rounded-md bg-[#8DB4E2]/15 flex items-center justify-center mb-5">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8DB4E2" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12c3-2 6-2 9 0s6 2 9 0"/></svg>
         </div>
         <h3 class="text-xl font-bold mb-3">New Court Construction</h3>
         <p class="text-white/65 leading-relaxed mb-4">Pickleball, tennis, and basketball courts built on a solid base. We pour, surface, stripe, and install nets and posts.</p>
@@ -614,8 +615,8 @@
         <a href="new-construction.html" class="accent-text text-sm font-semibold hover:text-white transition inline-flex items-center gap-1">Learn more &rarr;</a>
       </div>
       <div class="card rounded-lg p-8 reveal">
-        <div class="w-12 h-12 rounded-md bg-[#0EA5E9]/15 flex items-center justify-center mb-5">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="2"><path d="M3 18h18M6 14l3-8 3 5 3-3 3 6"/></svg>
+        <div class="w-12 h-12 rounded-md bg-[#8DB4E2]/15 flex items-center justify-center mb-5">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8DB4E2" stroke-width="2"><path d="M3 18h18M6 14l3-8 3 5 3-3 3 6"/></svg>
         </div>
         <h3 class="text-xl font-bold mb-3">Resurfacing &amp; Repair</h3>
         <p class="text-white/65 leading-relaxed mb-4">Old court looking rough? We fix cracks, clean the surface, recoat, and restripe. Adds years to your court for a fraction of the cost of a new build.</p>
@@ -628,8 +629,8 @@
         <a href="resurfacing.html" class="accent-text text-sm font-semibold hover:text-white transition inline-flex items-center gap-1">Learn more &rarr;</a>
       </div>
       <div class="card rounded-lg p-8 reveal">
-        <div class="w-12 h-12 rounded-md bg-[#0EA5E9]/15 flex items-center justify-center mb-5">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="1"/><line x1="12" y1="5" x2="12" y2="19"/><line x1="3" y1="12" x2="21" y2="12"/></svg>
+        <div class="w-12 h-12 rounded-md bg-[#8DB4E2]/15 flex items-center justify-center mb-5">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8DB4E2" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="1"/><line x1="12" y1="5" x2="12" y2="19"/><line x1="3" y1="12" x2="21" y2="12"/></svg>
         </div>
         <h3 class="text-xl font-bold mb-3">Multi-Sport Conversions</h3>
         <p class="text-white/65 leading-relaxed mb-4">Want pickleball and tennis on the same slab? We design and stripe multi-use courts so your space works for the whole family.</p>
@@ -644,10 +645,10 @@
     </div>
     <div class="mt-10 reveal flex flex-wrap items-center gap-3">
       <span class="text-[12px] font-semibold uppercase tracking-wider text-white/60 mr-1">Courts we build:</span>
-      <a href="pickleball-courts.html" class="text-[13px] font-semibold px-4 py-2 rounded-full border border-white/15 hover:border-[#0EA5E9] hover:text-[#0EA5E9] transition">Pickleball courts</a>
-      <a href="tennis-courts.html" class="text-[13px] font-semibold px-4 py-2 rounded-full border border-white/15 hover:border-[#0EA5E9] hover:text-[#0EA5E9] transition">Tennis courts</a>
-      <a href="basketball-courts.html" class="text-[13px] font-semibold px-4 py-2 rounded-full border border-white/15 hover:border-[#0EA5E9] hover:text-[#0EA5E9] transition">Basketball courts</a>
-      <a href="sand-volleyball.html" class="text-[13px] font-semibold px-4 py-2 rounded-full border border-white/15 hover:border-[#0EA5E9] hover:text-[#0EA5E9] transition">Sand volleyball</a>
+      <a href="pickleball-courts.html" class="text-[13px] font-semibold px-4 py-2 rounded-full border border-white/15 hover:border-[#8DB4E2] hover:text-[#8DB4E2] transition">Pickleball courts</a>
+      <a href="tennis-courts.html" class="text-[13px] font-semibold px-4 py-2 rounded-full border border-white/15 hover:border-[#8DB4E2] hover:text-[#8DB4E2] transition">Tennis courts</a>
+      <a href="basketball-courts.html" class="text-[13px] font-semibold px-4 py-2 rounded-full border border-white/15 hover:border-[#8DB4E2] hover:text-[#8DB4E2] transition">Basketball courts</a>
+      <a href="sand-volleyball.html" class="text-[13px] font-semibold px-4 py-2 rounded-full border border-white/15 hover:border-[#8DB4E2] hover:text-[#8DB4E2] transition">Sand volleyball</a>
     </div>
   </div>
 </section>
@@ -655,7 +656,7 @@
 <!-- Calculator banner -->
 <section class="py-16 md:py-20 px-6 md:px-12">
   <div class="max-w-[1280px] mx-auto reveal">
-    <div class="relative overflow-hidden rounded-xl border border-white/15" style="background: linear-gradient(135deg, rgba(14,165,233,0.18) 0%, rgba(14,165,233,0.05) 50%, rgba(31,41,55,0.4) 100%);">
+    <div class="relative overflow-hidden rounded-xl border border-white/15" style="background: linear-gradient(135deg, rgba(141,180,226,0.18) 0%, rgba(141,180,226,0.05) 50%, rgba(28,46,82,0.4) 100%);">
       <div class="grid grid-cols-1 md:grid-cols-5 gap-6 items-center p-8 md:p-12">
         <div class="md:col-span-3">
           <p class="accent-text text-[12px] font-semibold uppercase tracking-wider mb-3">Quick Estimate Tool</p>
@@ -688,7 +689,7 @@
   </div>
 </section>
 
-<section id="process" class="py-24 md:py-32 px-6 md:px-12 bg-[#1F2937]">
+<section id="process" class="py-24 md:py-32 px-6 md:px-12 bg-[#1C2E52]">
   <div class="max-w-[1280px] mx-auto reveal">
     <div class="mb-14 max-w-2xl">
       <p class="accent-text text-[12px] font-semibold uppercase tracking-wider mb-3">How It Works</p>
@@ -729,8 +730,8 @@
     </div>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
       <div class="flex gap-4">
-        <div class="flex-shrink-0 w-10 h-10 rounded-md bg-[#0EA5E9]/15 flex items-center justify-center">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        <div class="flex-shrink-0 w-10 h-10 rounded-md bg-[#8DB4E2]/15 flex items-center justify-center">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8DB4E2" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
         </div>
         <div>
           <h3 class="text-lg font-bold mb-2">Local crew, local knowledge</h3>
@@ -738,8 +739,8 @@
         </div>
       </div>
       <div class="flex gap-4">
-        <div class="flex-shrink-0 w-10 h-10 rounded-md bg-[#0EA5E9]/15 flex items-center justify-center">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        <div class="flex-shrink-0 w-10 h-10 rounded-md bg-[#8DB4E2]/15 flex items-center justify-center">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8DB4E2" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
         </div>
         <div>
           <h3 class="text-lg font-bold mb-2">Honest, itemized quotes</h3>
@@ -747,8 +748,8 @@
         </div>
       </div>
       <div class="flex gap-4">
-        <div class="flex-shrink-0 w-10 h-10 rounded-md bg-[#0EA5E9]/15 flex items-center justify-center">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        <div class="flex-shrink-0 w-10 h-10 rounded-md bg-[#8DB4E2]/15 flex items-center justify-center">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8DB4E2" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
         </div>
         <div>
           <h3 class="text-lg font-bold mb-2">Materials that hold up</h3>
@@ -756,8 +757,8 @@
         </div>
       </div>
       <div class="flex gap-4">
-        <div class="flex-shrink-0 w-10 h-10 rounded-md bg-[#0EA5E9]/15 flex items-center justify-center">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        <div class="flex-shrink-0 w-10 h-10 rounded-md bg-[#8DB4E2]/15 flex items-center justify-center">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8DB4E2" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
         </div>
         <div>
           <h3 class="text-lg font-bold mb-2">We clean up</h3>
@@ -771,7 +772,7 @@
 <!-- Service areas -->
 
 
-<section id="faq" class="py-24 md:py-32 px-6 md:px-12 bg-[#1F2937]">
+<section id="faq" class="py-24 md:py-32 px-6 md:px-12 bg-[#1C2E52]">
   <div class="max-w-[900px] mx-auto reveal">
     <div class="mb-14">
       <p class="accent-text text-[12px] font-semibold uppercase tracking-wider mb-3">FAQ</p>
@@ -824,7 +825,7 @@
   </div>
 </section>
 
-<section id="contact" class="py-24 md:py-32 px-6 md:px-12 bg-[#111827] border-t border-white/10">
+<section id="contact" class="py-24 md:py-32 px-6 md:px-12 bg-[#15233F] border-t border-white/10">
   <div class="max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16">
     <div class="lg:col-span-5 reveal">
       <p class="accent-text text-[12px] font-semibold uppercase tracking-wider mb-3">Get In Touch</p>
@@ -833,11 +834,11 @@
       <div class="space-y-6 border-t border-white/10 pt-8">
         <div>
           <p class="text-[12px] uppercase tracking-wider text-white/50 mb-2 font-semibold">Email</p>
-          <a href="mailto:estimating@nwsportcourts.com" class="text-white text-lg hover:text-[#0EA5E9] transition">estimating@nwsportcourts.com</a>
+          <a href="mailto:estimating@nwsportcourts.com" class="text-white text-lg hover:text-[#8DB4E2] transition">estimating@nwsportcourts.com</a>
         </div>
         <div>
           <p class="text-[12px] uppercase tracking-wider text-white/50 mb-2 font-semibold">Phone</p>
-          <a href="tel:+13605048647" class="text-white text-lg hover:text-[#0EA5E9] transition">(360) 504-8647</a>
+          <a href="tel:+13605048647" class="text-white text-lg hover:text-[#8DB4E2] transition">(360) 504-8647</a>
         </div>
         <div>
           <p class="text-[12px] uppercase tracking-wider text-white/50 mb-2 font-semibold">Hours</p>
@@ -851,24 +852,24 @@
       </div>
     </div>
     <div class="lg:col-span-7 reveal">
-      <form id="contact-form" data-attribution action="https://formspree.io/f/xojrgdyq" method="POST" class="bg-[#1F2937] rounded-lg p-8 md:p-10 border border-white/10 space-y-6">
+      <form id="contact-form" data-attribution action="https://formspree.io/f/xojrgdyq" method="POST" class="bg-[#1C2E52] rounded-lg p-8 md:p-10 border border-white/10 space-y-6">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
           <div>
             <label for="c-name" class="block text-[12px] font-semibold text-white/70 uppercase tracking-wider mb-2">Name</label>
-            <input id="c-name" type="text" name="name" autocomplete="name" class="w-full bg-[#111827] border border-white/15 rounded-md px-4 py-3 outline-none focus-accent transition" required>
+            <input id="c-name" type="text" name="name" autocomplete="name" class="w-full bg-[#15233F] border border-white/15 rounded-md px-4 py-3 outline-none focus-accent transition" required>
           </div>
           <div>
             <label for="c-phone" class="block text-[12px] font-semibold text-white/70 uppercase tracking-wider mb-2">Phone</label>
-            <input id="c-phone" type="tel" name="phone" autocomplete="tel" class="w-full bg-[#111827] border border-white/15 rounded-md px-4 py-3 outline-none focus-accent transition" required>
+            <input id="c-phone" type="tel" name="phone" autocomplete="tel" class="w-full bg-[#15233F] border border-white/15 rounded-md px-4 py-3 outline-none focus-accent transition" required>
           </div>
         </div>
         <div>
           <label for="c-email" class="block text-[12px] font-semibold text-white/70 uppercase tracking-wider mb-2">Email</label>
-          <input id="c-email" type="email" name="email" autocomplete="email" class="w-full bg-[#111827] border border-white/15 rounded-md px-4 py-3 outline-none focus-accent transition" required>
+          <input id="c-email" type="email" name="email" autocomplete="email" class="w-full bg-[#15233F] border border-white/15 rounded-md px-4 py-3 outline-none focus-accent transition" required>
         </div>
         <div>
           <label for="c-type" class="block text-[12px] font-semibold text-white/70 uppercase tracking-wider mb-2">Project Type (optional)</label>
-          <select id="c-type" name="project_type" class="w-full bg-[#111827] border border-white/15 rounded-md px-4 py-3 outline-none focus-accent transition">
+          <select id="c-type" name="project_type" class="w-full bg-[#15233F] border border-white/15 rounded-md px-4 py-3 outline-none focus-accent transition">
             <option value="">Select a project type</option>
             <option value="new-pickleball">New pickleball court</option>
             <option value="new-tennis">New tennis court</option>
@@ -880,7 +881,7 @@
         </div>
         <div>
           <label for="c-msg" class="block text-[12px] font-semibold text-white/70 uppercase tracking-wider mb-2">What can we help with? (optional)</label>
-          <textarea id="c-msg" name="message" rows="4" placeholder="Size, timeline, anything you want us to know — or leave blank and we'll ask." class="w-full bg-[#111827] border border-white/15 rounded-md px-4 py-3 outline-none focus-accent transition resize-none"></textarea>
+          <textarea id="c-msg" name="message" rows="4" placeholder="Size, timeline, anything you want us to know — or leave blank and we'll ask." class="w-full bg-[#15233F] border border-white/15 rounded-md px-4 py-3 outline-none focus-accent transition resize-none"></textarea>
         </div>
         <div id="form-status" class="form-status hidden text-sm"></div>
         <button type="submit" id="submit-btn" class="btn-primary w-full md:w-auto px-10 py-4 text-[14px] font-semibold rounded-md transition">Send Inquiry</button>
@@ -906,7 +907,7 @@
 
 </main>
 
-<footer class="py-10 px-6 border-t border-white/10 bg-[#111827]">
+<footer class="py-10 px-6 border-t border-white/10 bg-[#15233F]">
     <nav class="max-w-[1280px] mx-auto flex flex-wrap justify-center gap-x-6 gap-y-2 pb-6 mb-6 border-b border-white/10" aria-label="Footer">
       <a href="services.html" class="text-[11px] text-white/50 hover:text-white transition-colors">All Services</a>
       <a href="new-construction.html" class="text-[11px] text-white/50 hover:text-white transition-colors">New Construction</a>
@@ -940,13 +941,7 @@
     </nav>
   <div class="max-w-[1280px] mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
     <div class="flex items-center gap-3">
-      <svg width="22" height="22" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <circle cx="16" cy="16" r="16" fill="#1F5FA6"/><rect x="6.9" y="9.6" width="18.2" height="12.8" fill="none" stroke="#FFFFFF" stroke-width="2.7"/><line x1="16" y1="9.6" x2="16" y2="22.4" stroke="#FFFFFF" stroke-width="2.7"/>
-      </svg>
-      <div class="flex flex-col leading-tight">
-        <span class="text-[13px] font-bold text-white">North West Sport Courts</span>
-        <span class="text-[11px] text-white/50">Lynden, WA &middot; <a href="tel:+13605048647" class="hover:text-white">(360) 504-8647</a> &middot; <a href="mailto:estimating@nwsportcourts.com" class="hover:text-white">estimating@nwsportcourts.com</a></span>
-      </div>
+      <div class="flex flex-col gap-3 items-center md:items-start"><span class="nwsc-lockup"><img src="/assets/brand/nwsc-mark-reverse.webp" alt="" class="nwsc-mark" width="75" height="40" style="height:40px;width:auto"><span class="nwsc-wordmark" style="font-size:16px">North West<br>Sport Courts</span></span><span class="text-[11px] text-white/50">Lynden, WA &middot; <a href="tel:+13605048647" class="hover:text-white">(360) 504-8647</a> &middot; <a href="mailto:estimating@nwsportcourts.com" class="hover:text-white">estimating@nwsportcourts.com</a></span></div>
     </div>
     <div class="text-center md:text-right">
       <p class="text-[11px] text-white/50 mb-1">Serving the Puget Sound region, from Whatcom County to Olympia &middot; <a href="https://g.page/r/CfLVwxdPLCObEBM" target="_blank" rel="noopener" class="hover:text-white underline underline-offset-2">Google Business Profile</a> &middot; <a href="https://g.page/r/CfLVwxdPLCObEBM/review" target="_blank" rel="noopener" class="hover:text-white underline underline-offset-2">Leave us a review</a></p>
@@ -1002,7 +997,7 @@
           gtag('event', 'generate_lead', {'event_category': 'Contact Form', 'event_label': form.id === 'hero-form' ? 'Hero Quote Request' : 'Quote Request'});
           gtag('event', 'conversion', {'send_to': 'AW-18189266712'});
           status.textContent = "Thanks! We got your message and will be in touch within one business day.";
-          status.className = 'form-status text-sm text-[#0EA5E9] font-semibold';
+          status.className = 'form-status text-sm text-[#8DB4E2] font-semibold';
           submitBtn.classList.add('hidden');
         } else {
           const data = await res.json();
