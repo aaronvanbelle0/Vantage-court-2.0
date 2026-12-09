@@ -49,8 +49,44 @@
 
     found.landing_page = (window.location.pathname + window.location.search).slice(0, 300);
     found.referrer = (document.referrer || '').slice(0, 300);
+    var ai = aiSource(found.referrer, found.utm_source);
+    if (ai) {
+      found.ai_source = ai;
+      if (typeof gtag === 'function') {
+        gtag('event', 'ai_referral', { ai_source: ai, landing_page: found.landing_page });
+      }
+    }
     save(found);
     return found;
+  }
+
+  /* AI assistant referrals.
+   *
+   * Visitors sent by ChatGPT, Perplexity, Copilot, Gemini, Claude and similar
+   * tools are tagged as ai_source on the lead (hidden form field) and as an
+   * `ai_referral` GA4 event, so the monthly SEO / AI visibility report can show
+   * how many visits and leads AI answers produce. ChatGPT also appends
+   * utm_source=chatgpt.com to links it cites, so the utm value is checked too.
+   */
+  var AI_HOSTS = [
+    ['chatgpt.com', 'ChatGPT'], ['chat.openai.com', 'ChatGPT'], ['openai.com', 'ChatGPT'],
+    ['perplexity.ai', 'Perplexity'], ['copilot.microsoft.com', 'Copilot'],
+    ['gemini.google.com', 'Gemini'], ['bard.google.com', 'Gemini'],
+    ['claude.ai', 'Claude'], ['you.com', 'You.com'], ['phind.com', 'Phind'],
+    ['meta.ai', 'Meta AI'], ['grok.com', 'Grok'], ['deepseek.com', 'DeepSeek']
+  ];
+
+  function aiSource(referrer, utmSource) {
+    var hay = [];
+    try { if (referrer) hay.push(new URL(referrer).hostname.toLowerCase()); } catch (e) {}
+    if (utmSource) hay.push(String(utmSource).toLowerCase());
+    for (var i = 0; i < hay.length; i++) {
+      for (var j = 0; j < AI_HOSTS.length; j++) {
+        var h = AI_HOSTS[j][0];
+        if (hay[i] === h || hay[i].slice(-(h.length + 1)) === '.' + h) return AI_HOSTS[j][1];
+      }
+    }
+    return '';
   }
 
   // Every form that should carry attribution is marked `data-attribution`.
