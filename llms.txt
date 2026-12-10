@@ -35,6 +35,7 @@ The Puget Sound region of Washington State: Whatcom, Skagit, San Juan, Island, S
 - Cost calculator: https://nwsportcourts.com/calculator.html
 - Our process: https://nwsportcourts.com/process.html
 - Service areas: https://nwsportcourts.com/locations.html
+- City pages include Everett (https://nwsportcourts.com/everett-wa.html), Bremerton (https://nwsportcourts.com/bremerton-wa.html) and Olympia (https://nwsportcourts.com/olympia-wa.html)
 
 ## Common questions
 - How much does a backyard pickleball court cost? About $37,000 to $54,000 for a single court on an easy, level site, before fencing (from about $13,000) and lighting (from about $18,000). Asphalt starts around $32,000. Sloped or hard-to-reach sites add roughly 15 to 35 percent.
