@@ -1,4 +1,4 @@
-/* North West Sport Courts - lead attribution capture
+/* North West Athletic Courts - lead attribution capture
  *
  * Records how a visitor arrived and carries it through to the contact form,
  * so a lead in the CRM can be tied back to the campaign that paid for it.

@@ -1,6 +1,6 @@
-# nwsportcourts.com
+# nwathleticcourts.com
 
-Static HTML site for North West Sport Courts, served by GitHub Pages from `main` (custom domain in `CNAME`).
+Static HTML site for North West Athletic Courts, served by GitHub Pages from `main` (custom domain in `CNAME`).
 
 ## Editing pages
 
@@ -23,7 +23,7 @@ Commit `assets/site.css` along with your page changes. If you skip the rebuild, 
 | Services hub | `services.html` |
 | By service | `new-construction.html`, `resurfacing.html`, `conversions.html`, `sand-volleyball.html` |
 | By sport | `pickleball-courts.html`, `tennis-courts.html`, `basketball-courts.html` |
-| Pricing | `sport-court-cost.html` (guide), `calculator.html` (interactive) |
+| Pricing | `athletic-court-cost.html` (guide), `calculator.html` (interactive) |
 | Service areas | `locations.html` + one `<city>-wa.html` per city |
 | Other | `process.html`, `privacy-policy.html`, `404.html` |
 
@@ -32,15 +32,15 @@ Header and footer are identical on every page (except the active-link highlight)
 ## SEO checklist for new pages
 
 - Unique `<title>` (≤ 60 characters) and meta description (≤ 155)
-- `<link rel="canonical">` with the full `https://nwsportcourts.com/...` URL
+- `<link rel="canonical">` with the full `https://nwathleticcourts.com/...` URL
 - One `<h1>` containing the service and location
-- `og:image` → `https://nwsportcourts.com/og-image.jpg`
+- `og:image` → `https://nwathleticcourts.com/og-image.jpg`
 - JSON-LD: `Service` + `BreadcrumbList`, and `FAQPage` if the page has FAQs (FAQ text must match what is on the page)
 - `width` and `height` on every `<img>`
 - Add the URL to `sitemap.xml`
 
 ## Pricing
 
-Price ranges in page copy match the calculator's `BASE_PRICES` in `calculator.html` (easy site, before add-ons). If you recalibrate the calculator, update `sport-court-cost.html` and the price cards on `new-construction.html`, `resurfacing.html`, the sport pages, and the city-page FAQs.
+Price ranges in page copy match the calculator's `BASE_PRICES` in `calculator.html` (easy site, before add-ons). If you recalibrate the calculator, update `athletic-court-cost.html` and the price cards on `new-construction.html`, `resurfacing.html`, the sport pages, and the city-page FAQs.
 
 Keep customer names and bid details out of page source: this repo and every page's source are public.

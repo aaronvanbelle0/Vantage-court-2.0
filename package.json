@@ -1,7 +1,7 @@
 {
-  "name": "nwsportcourts",
+  "name": "nwathleticcourts",
   "private": true,
-  "description": "Static site for nwsportcourts.com (GitHub Pages)",
+  "description": "Static site for nwathleticcourts.com (GitHub Pages)",
   "scripts": {
     "build:css": "tailwindcss -i ./src/input.css -o ./assets/site.css --minify",
     "watch:css": "tailwindcss -i ./src/input.css -o ./assets/site.css --watch"

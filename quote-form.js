@@ -1,4 +1,4 @@
-/* North West Sport Courts - shared quote form handler.
+/* North West Athletic Courts - shared quote form handler.
  *
  * Binds every form marked `data-quote-form`: posts to Formspree over fetch,
  * shows an inline result in place, and fires the GA4 lead event plus the

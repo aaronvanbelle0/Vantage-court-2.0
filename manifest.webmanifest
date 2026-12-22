@@ -1,7 +1,7 @@
 {
-  "name": "North West Sport Courts",
+  "name": "North West Athletic Courts",
   "short_name": "NWSC",
-  "description": "Sport court construction and resurfacing across the Puget Sound region.",
+  "description": "Athletic court construction and resurfacing across the Puget Sound region.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#15233F",

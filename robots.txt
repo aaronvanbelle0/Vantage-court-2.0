@@ -1,8 +1,8 @@
-# North West Sport Courts - robots.txt
+# North West Athletic Courts - robots.txt
 # Allow all reputable crawlers full access
 
 User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://nwsportcourts.com/sitemap.xml
+Sitemap: https://nwathleticcourts.com/sitemap.xml
