@@ -14,7 +14,7 @@
  */
 (function () {
   var PHONE = '(360) 504-8647';
-  var EMAIL = 'estimating@nwsportcourts.com';
+  var EMAIL = 'estimating@nwathleticcourts.com';
 
   function show(status, message, ok) {
     if (!status) return;
